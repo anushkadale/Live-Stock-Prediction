@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Live Stock Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Student Info -->
+<div class="student-info">
+    <p>Anushka Dale</p>
+    <span>Roll No: 13 | TE Comp</span>
+</div>
+
+<div class="container">
+    <h1>📈 Live Stock Prediction</h1>
+    <p class="subtitle">AI Based Stock Market Analysis</p>
+
+    <div class="input-box">
+        <input type="text" id="stock" placeholder="Enter Stock Symbol (eg. AAPL)">
+        <button onclick="predictStock()">Predict</button>
+    </div>
+
+    <div class="result">
+        <h2 id="price">Current Price: --</h2>
+        <h2 id="prediction">Prediction: --</h2>
+    </div>
+
+    <canvas id="stockChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
